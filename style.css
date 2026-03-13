@@ -1,0 +1,172 @@
+/* Universal Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('body\ img.png'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+
+ 
+.container {
+    background: rgba(255, 255, 255, 0.1);  
+    backdrop-filter: blur(15px);  
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    width: 600px;
+    color: white;
+   
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 
+                0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    text-align: center;
+     box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+     border-radius: 15px;
+    padding: 5px;
+    background: rgba(0, 119, 255, 0.8);
+}
+
+/* Amount styling */
+.amount input {
+    width: 100%;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: white;
+    padding: 0 1rem;
+    outline: none;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Horizontal Layout for From and To */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Yahan hum logic laga rahe hain takay baghair extra div ke horizontal ho jaye */
+.from, .to {
+    display: inline-block;
+    width: 40%; /* Dono side by side aa jayein */
+}
+
+.dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+/* Icon ko center mein align karna */
+form i {
+    display: inline-block;
+    width: 10%;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #fff;
+    vertical-align: middle;
+    margin-top: 35px; /* Alignment adjust karne ke liye */
+    
+}
+
+/* Select Container Styling */
+.select-container {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.select-container img {
+    width: 25px;
+    margin-right: 5px;
+    border-radius: 2px;
+}
+
+.select-container select {
+    width: 100%;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    
+}
+
+.select-container select option {
+    background: #222; /* Dropdown text color fix */
+}
+
+/* Message styling */
+.msg {
+    margin: 1.5rem 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Button Styling */
+button {
+    height: 50px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background: rgba(0, 119, 255, 0.8);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+     font-size: large;
+}
+
+@media (max-width: 600px) {
+    /* 1. Container ki width choti karna */
+    .container {
+        width: 90%; /* Screen ke hisab se 90% width le lega */
+        padding: 1.5rem;
+    }
+
+    /* 2. Dropdown ko ek ke niche ek lana */
+    .dropdown {
+        flex-direction: column; /* Row ki bajaye column ban jayega */
+    }
+
+    /* 3. From aur To ki width full karna */
+    .from, .to {
+        width: 100%; 
+    }
+
+    /* 4. Exchange Icon (i) ki position set karna */
+    form i {
+        margin-top: 10px ; /* Upar niche thora gap */
+        transform: rotate(90deg); /* Horizontal icon ko vertical kar dena */
+        align-items: center;
+    }
+}
